@@ -1,4 +1,4 @@
-# Bookly Support Agent
+# Bookly AI Agent
 
 AI agent for Bookly, a fictional online bookstore. Built on Anthropic's Claude API with tool calling and an agentic loop.
 
